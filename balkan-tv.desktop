@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Балкан ТВ
+Exec=python3 /home/user/balkan_tv.py
+Icon=/home/user/balkan_tv.svg
+Terminal=false
+Categories=AudioVideo;Video;TV;
